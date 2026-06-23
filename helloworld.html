@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的游戏世界‑首页</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url("bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            position:relative;
+        }
+        body::before{
+            content:"";
+            position:fixed;
+            width:100%;
+            height:100%;
+            background-color:rgba(255,255,255,0.65);
+            z-index:-1;
+        }
+        nav{background:#222;text-align:center;padding:14px;}
+        nav a{color:#fff;text-decoration:none;margin:0 16px;font-size:17px;}
+        nav a:hover{color:#ffb84d;}
+        .banner{width:100%;}
+        .banner img{width:100%;display:block;}
+        h1{text-align:center;font-size:42px;font-weight:900;margin:20px 0;color:#000;}
+        .intro{max-width:1000px;margin:0 auto;text-align:center;font-size:18px;line-height:1.8;color:#444;padding:0 20px;}
+        .btn-group{max-width:900px;margin:40px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0 20px;}
+        .btn-item{background:#fff;padding:18px;text-align:center;border-radius:10px;box-shadow:0 2px 8px #ddd;text-decoration:none;color:#222;font-weight:bold;}
+        .btn-item:hover{background:#333;color:#fff;}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href=" ">首页</a >
+        <a href="place.html">打卡地点介绍</a >
+        <a href="dress.html">游戏穿搭展示</a >
+        <a href="gallery.html">风景图集</a >
+        <a href="message.html">游客留言</a >
+    </nav>
+
+    <div class="banner">
+        <img src="主图.jpg">
+    </div>
+    <h1>我的游戏世界</h1>
+    <div class="intro">
+        <p>记录在和平精英里发现的风景，分享游戏日常，写下游玩感想。</p >
+    </div>
+
+    <div class="btn-group">
+        <a class="btn-item" href="place.html">打卡地点介绍</a >
+        <a class="btn-item" href="dress.html">游戏穿搭展示</a >
+        <a class="btn-item" href="gallery.html">风景图集</a >
+        <a class="btn-item" href="message.html">游客留言</a >
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>打卡地点介绍</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url("bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            position:relative;
+        }
+        body::before{
+            content:"";
+            position:fixed;
+            width:100%;
+            height:100%;
+            background-color:rgba(255,255,255,0.65);
+            z-index:-1;
+        }
+        nav{background:#222;text-align:center;padding:14px;}
+        nav a{color:#fff;text-decoration:none;margin:0 16px;font-size:17px;}
+        nav a:hover{color:#ffb84d;}
+        h1{text-align:center;margin:30px;font-size:34px;font-weight:900;}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px;}
+        .site-card{display:flex;background:#fff;border-radius:12px;box-shadow:0 2px 8px #ddd;margin-bottom:24px;overflow:hidden;}
+        .site-img{width:45%;}
+        .site-img img{width:100%;height:100%;object-fit:cover;}
+        .site-text{width:55%;padding:22px;line-height:1.8;}
+        .site-text h3{margin-bottom:8px;font-size:22px;}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href=" ">首页</a >
+        <a href="place.html">打卡地点介绍</a >
+        <a href="dress.html">游戏穿搭展示</a >
+        <a href="gallery.html">风景图集</a >
+        <a href="message.html">游客留言</a >
+    </nav>
+    <h1>网红打卡点位</h1>
+    <div class="container">
+        <div class="site-card">
+            <div class="site-img"><img src="猫咪水潭.jpg"></div>
+            <div class="site-text">
+                <h3>1.猫咪水潭</h3>
+                <p>位置：灰烬村右下方</p >
+                <p>场景：天然猫形水塘，岸边长满青苔，水中分布锦鲤与睡莲，横置树干可供多人并排坐下，构图治愈可爱。</p >
+                <p>拍摄方式：人物坐在树干上，关闭游戏UI，镜头远距离俯拍，完整框出猫型轮廓。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="螺旋环形池塘.jpg"></div>
+            <div class="site-text">
+                <h3>2.螺旋环形池塘</h3>
+                <p>位置：灰烬村左上方</p >
+                <p>场景：由石块层层围成的螺旋水域，四周铺满粉色落花，一旁有巨型樱花树，水面清澈通透。</p >
+                <p>拍摄方式：蹲在水池最内侧，拉高俯视角度，可以拍下完整的漩涡造型。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="水下海洋隧道.jpg"></div>
+            <div class="site-text">
+                <h3>3.水下海洋隧道</h3>
+                <p>位置：实验室区域</p >
+                <p>场景：全透明环形水下通道，四周海水环绕，鱼群、珊瑚、气泡遍布，氛围感十足，多人合照效果最佳。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="爱心海湾.jpg"></div>
+            <div class="site-text">
+                <h3>4.爱心海湾</h3>
+                <p>位置：冰河禁区</p >
+                <p>场景：心形露天水池，黄昏时分落日倒映水面，还有跳跃的海豚特效，是最热门的双人打卡点位。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="玫瑰石拱门.jpg"></div>
+            <div class="site-text">
+                <h3>5.玫瑰石拱门</h3>
+                <p>位置：古迹坛附近</p >
+                <p>场景：老旧石砌墙体，墙面爬满盛开的粉色蔷薇，傍晚暖金色阳光洒落，非常适合背影拍摄。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="Z城枫叶林.jpg"></div>
+            <div class="site-text">
+                <h3>6.Z城枫叶林</h3>
+                <p>位置：地图左上角</p >
+                <p>场景：大片枫树、秋千、野餐区域，风格清新，适合闺蜜合照。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="水城爱心小岛.jpg"></div>
+            <div class="site-text">
+                <h3>7.水城爱心小岛</h3>
+                <p>位置：废墟和水城中间的河道</p >
+                <p>场景：天然爱心陆地，位置偏僻，几乎不会遇到其他玩家。</p >
+            </div>
+        </div>
+        <div class="site-card">
+            <div class="site-img"><img src="金色向日葵花海.jpg"></div>
+            <div class="site-text">
+                <h3>8.金色向日葵花海</h3>
+                <p>位置：山谷地图下方野区</p >
+                <p>场景：成片向日葵，白天光线充足，亮色服装出片效果极好。</p >
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游戏穿搭展示</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif;}
+        body{
+            background: url("bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            position:relative;
+        }
+        body::before{
+            content:"";
+            position:fixed;
+            width:100%;
+            height:100%;
+            background-color:rgba(255,255,255,0.65);
+            z-index:-1;
+        }
+        nav{background:#222;text-align:center;padding:14px;}
+        nav a{color:#fff;text-decoration:none;margin:0 16px;font-size:17px;}
+        nav a:hover{color:#ffb84d;}
+        h1{text-align:center;margin:30px;font-size:34px;font-weight:900;}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px;}
+        .main-card{background:#fff;border-radius:12px;box-shadow:0 2px 8px #ddd;padding:24px;}
+        .main-card img{width:100%;border-radius:8px;}
+        .desc-text{margin-top:20px;line-height:1.8;font-size:17px;}
+    </style>
+</head>
+<body>
+    <nav>
+        <a href=" ">首页</a >
+        <a href="place.html">打卡地点介绍</a >
+        <a href="dress.html">游戏穿搭展示</a >
+        <a href="gallery.html">风景图集</a >
+        <a href="message.html">游客留言</a >
+    </nav>
+    <h1>游戏穿搭展示</h1>
+    <div class="container">
+        <div class="main-card">
+            <img src="dressimg.jpg">
+            <div class="desc-text">
+                <h3>套装介绍</h3>
+                <p>搭配风格：甜系可爱风，包含多款软萌套装，配色以粉色、白色、浅蓝为主。</p >
+                <p>配色设计：大量使用马卡龙色系，玩偶元素、蝴蝶结装饰，少女感突出。</p >
+                <p>搭配心得：该系列服饰色彩亮眼，在游戏场景中拍照辨识度高，非常适合打卡拍摄。</p >
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>风景图集</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:"Microsoft YaHei",sans-serif;
+        }
+        body{
+            background: url("bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            position:relative;
+        }
+        body::before{
+            content:"";
+            position:fixed;
+            width:100%;
+            height:100%;
+            background-color:rgba(255,255,255,0.65);
+            z-index:-1;
+        }
+        nav{
+            background:#222;
+            text-align:center;
+            padding:14px;
+        }
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin:0 16px;
+            font-size:17px;
+        }
+        nav a:hover{
+            color:#ffb84d;
+        }
+        h1{
+            text-align:center;
+            margin:30px;
+            font-size:34px;
+            font-weight:900;
+        }
+        .container{
+            max-width:1200px;
+            margin:0 auto;
+            padding:0 20px;
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:24px;
+        }
+        .pic-item{
+            background:#fff;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 2px 8px #ddd;
+        }
+        .pic-item img{
+            width:100%;
+            display:block;
+        }
+        .pic-name{
+            text-align:center;
+            padding:14px;
+            font-size:16px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href=" ">首页</a >
+        <a href="place.html">打卡地点介绍</a >
+        <a href="dress.html">游戏穿搭展示</a >
+        <a href="gallery.html">风景图集</a >
+        <a href="message.html">游客留言</a >
+    </nav>
+    <h1>风景图集</h1>
+    <div class="container">
+        <div class="pic-item">
+            <img src="pic1.jpg">
+            <div class="pic-name">木质花架栈道</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic2.jpg">
+            <div class="pic-name">栈道双人合影</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic3.jpg">
+            <div class="pic-name">红色花海双人场景</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic4.jpg">
+            <div class="pic-name">花海特写画面</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic5.jpg">
+            <div class="pic-name">水下隧道单人景</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic6.jpg">
+            <div class="pic-name">水族馆大厅</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic7.jpg">
+            <div class="pic-name">雪山湖泊观景台</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic8.jpg">
+            <div class="pic-name">螺旋环形池塘</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic9.jpg">
+            <div class="pic-name">睡莲水景</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic10.jpg">
+            <div class="pic-name">海边花廊观景台</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic11.jpg">
+            <div class="pic-name">星光隧道</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic12.jpg">
+            <div class="pic-name">自由沙滩</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic13.jpg">
+            <div class="pic-name">爱心海湾</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic14.jpg">
+            <div class="pic-name">火山花海露台</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic15.jpg">
+            <div class="pic-name">玫瑰石拱门</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic16.jpg">
+            <div class="pic-name">复古花墙</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic17.jpg">
+            <div class="pic-name">缤纷花丛</div>
+        </div>
+        <div class="pic-item">
+            <img src="pic18.jpg">
+            <div class="pic-name">猫形书屋夜景</div>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh‑CN">
+<head>
+    <meta charset="UTF‑8">
+    <title>留言页面</title>
+    <style>
+        .message‑box{
+            width: 100%;
+            height: 600px;
+            /*背景图片*/
+            background: url("carousel.jpg") no‑repeat center center;
+            background‑size: cover;
+            position: relative;
+        }
+        /*降低背景透明度蒙版*/
+        .message‑box::before{
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255,255,255,0.6);
+        }
+        .ui‑content{
+            position: relative;
+            z‑index: 2;
+            padding: 40px;
+        }
+        textarea{
+            width: 450px;
+            height: 180px;
+            padding: 12px;
+            border‑radius: 8px;
+            border: #fff solid 1px;
+            background: rgba(255,255,255,0.75);
+        }
+        button{
+            margin‑top:15px;
+            padding: 8px 22px;
+            border: none;
+            border‑radius: 6px;
+            background: #ff77aa;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="message‑box">
+    <div class="ui‑content">
+        <h2>留下你的留言</h2>
+        <textarea placeholder="在此输入内容..."></textarea>
+        <br>
+        <button>提交留言</button>
+    </div>
+</div>
+</body>
+</html>
